@@ -1,6 +1,6 @@
 # Name: UT1 Bundle - Adult
 # Source: https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz
-# Generated: 2026-12-03T00:34:35+00:00
+# Generated: 2026-12-04T03:16:24+00:00
 # Categories: adult
 
 0-12kids.com
@@ -514235,7 +514235,6 @@ bibbsrevenge.blogspot.ug
 bibeautiful.tumblr.com
 bibeksebasangha.org
 bibettospoleto.it
-bibex.com
 bibfetish.tumblr.com
 bibi-noel-pornhdvideos.tumblr.com
 bibi-sweet.nl
@@ -2676329,3 +2676328,4 @@ milf-porn-movies-arrow.blogspot.lt
 milf-porn-movies-arrow.blogspot.lu
 milf-porn-movies-arrow.blogspot.md
 milf-porn-movies-arrow.blogspot.mk
+milf-porn-movies-arrow.blogspot.mx

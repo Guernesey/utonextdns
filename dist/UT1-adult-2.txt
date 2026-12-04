@@ -1,9 +1,8 @@
 # Name: UT1 Bundle - Adult
 # Source: https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz
-# Generated: 2026-12-03T00:34:35+00:00
+# Generated: 2026-12-04T03:16:24+00:00
 # Categories: adult
 
-milf-porn-movies-arrow.blogspot.mx
 milf-porn-movies-arrow.blogspot.my
 milf-porn-movies-arrow.blogspot.nl
 milf-porn-movies-arrow.blogspot.no

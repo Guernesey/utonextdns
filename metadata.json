@@ -1,7 +1,7 @@
 {
   "source": "https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz",
   "homepage": "https://github.com/Guernesey/utonextdns",
-  "generated_at": "2026-12-03T00:34:40+00:00",
+  "generated_at": "2026-12-04T03:16:32+00:00",
   "categories": [
     {
       "id": "actuality",
@@ -20,7 +20,7 @@
         "https://raw.githubusercontent.com/Guernesey/utonextdns/main/dist/UT1-adult-1.txt",
         "https://raw.githubusercontent.com/Guernesey/utonextdns/main/dist/UT1-adult-2.txt"
       ],
-      "entries_count": 4589980
+      "entries_count": 4589979
     },
     {
       "id": "financial",
