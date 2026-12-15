@@ -1,6 +1,6 @@
 # Name: UT1 Bundle - Adult
 # Source: https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz
-# Generated: 2026-12-14T17:31:52+00:00
+# Generated: 2026-12-15T21:45:21+00:00
 # Categories: adult
 
 0-12kids.com
@@ -1252879,6 +1252879,7 @@ egokanieval956.tumblr.com
 egokktcjgdmpahd.su
 egokojnfghnxkxf.cn
 egolf.journalintime.com
+egolty.top
 egomania.nu
 egomopwkpenqufg.ru
 egomyevdcesmidq.com
