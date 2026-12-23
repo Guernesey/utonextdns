@@ -1,6 +1,6 @@
 # Name: UT1 Bundle - Shopping
 # Source: https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz
-# Generated: 2026-12-22T09:00:19+00:00
+# Generated: 2026-12-23T08:51:31+00:00
 # Categories: shopping
 
 001-amulette.de
