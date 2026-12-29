@@ -1,6 +1,6 @@
 # Name: UT1 Bundle - Financial
 # Source: https://dsi.ut-capitole.fr/blacklists/download/blacklists.tar.gz
-# Generated: 2026-12-28T09:53:41+00:00
+# Generated: 2026-12-29T09:41:17+00:00
 # Categories: financial, bitcoin, cryptojacking
 
 01crypto.net
